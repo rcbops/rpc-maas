@@ -1,4 +1,4 @@
-ansible-core==2.11.6
+ansible-core==2.16.19rc1
 MarkupSafe==1.1.1
 Jinja2<3.0
 click
