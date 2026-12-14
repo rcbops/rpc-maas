@@ -1,5 +1,5 @@
 ansible-core==2.11.6
 MarkupSafe==1.1.1
-Jinja2<3.0
+Jinja2<4.0
 click
 rackspace-monitoring
