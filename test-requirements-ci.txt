@@ -1,5 +1,5 @@
 # Match the legacy playbooks and lint policy without fetching a retired branch.
-ansible-core==2.11.12
+ansible-core==2.16.19rc1
 ansible-lint==5.0.10
 bandit==1.7.5
 bashate==2.1.1
