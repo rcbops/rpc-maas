@@ -4,7 +4,7 @@ ansible-lint==5.0.10
 bandit==1.7.5
 bashate==2.1.1
 doc8==0.11.2
-docutils==0.17.1
+docutils==0.23.1
 flake8==3.8.4
 Jinja2==3.0.3
 MarkupSafe==2.0.1
